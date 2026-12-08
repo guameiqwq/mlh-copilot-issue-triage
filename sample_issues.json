@@ -1,0 +1,6 @@
+[
+  {"number": 5, "title": "Fix a broken link in the quickstart", "labels": ["Help Wanted", "docs"]},
+  {"number": 8, "title": "Add a sample configuration", "labels": ["good first issue", "docs"]},
+  {"number": 3, "title": "Clarify the setup steps", "labels": ["GOOD FIRST ISSUE", "docs"]},
+  {"number": 2, "title": "Plan the next major release", "labels": ["planning"]}
+]
